@@ -164,7 +164,7 @@ const $=s=>document.querySelector(s);
 // theme
 $('#th').onclick=()=>{const d=document.documentElement,dark=getComputedStyle(d).getPropertyValue('--bg').trim()==='#070d1f';d.dataset.theme=dark?'light':'dark'};
 // typed roles
-const roles=['Incoming PhD, Mechanical Engineering','Circularity researcher','LCA and passport builder','Wildcat in the making'];let ri=0,ci=0,del=false;
+const roles=['Incoming PhD, Mechanical Engineering','Circularity Researcher','LCA and Digital Product Passport practitioner','Wildcat in the making'];let ri=0,ci=0,del=false;
 function tick(){const t=roles[ri];$('#typed').textContent=t.slice(0,ci);
 if(!del&&ci===t.length){del=true;return setTimeout(tick,1400)}
 if(del&&ci===0){del=false;ri=(ri+1)%roles.length}
